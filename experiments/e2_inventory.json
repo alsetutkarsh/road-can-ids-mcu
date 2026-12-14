@@ -1,0 +1,9 @@
+{
+ "log_format": "(timestamp_s) can0 IIIHEX#PAYLOADHEX",
+ "n_ambient": 12,
+ "n_attack": 33,
+ "ambient_hours": 2.979806744919883,
+ "attack_minutes": 28.38296419183413,
+ "total_frames": 28244539,
+ "ambient_unique_ids": 106
+}

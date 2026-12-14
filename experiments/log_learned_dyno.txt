@@ -1,0 +1,39 @@
+prep 8.051329135894775
+AE fold 0 seed 0 0.114 41.65592980384827
+AE fold 0 seed 1 0.122 75.75117683410645
+AE fold 0 seed 2 0.116 105.02858877182007
+AE fold 0 seed 3 0.12 137.35257935523987
+AE fold 0 seed 4 0.117 165.60525107383728
+AE fold 0 seed 5 0.116 199.44640827178955
+AE fold 0 seed 6 0.12 258.09037828445435
+AE fold 0 seed 7 0.124 292.85847878456116
+AE fold 0 seed 8 0.121 327.75981307029724
+AE fold 0 seed 9 0.109 358.5754632949829
+AE fold 1 seed 0 0.106 389.5662167072296
+AE fold 2 seed 0 0.123 417.23490619659424
+AE fold 3 seed 0 0.116 443.75934767723083
+LGB fold 0 correlated_signal 506.71536445617676
+LGB fold 0 fuzzing 556.6432955265045
+LGB fold 0 max_engine_coolant_temp 605.7065653800964
+LGB fold 0 max_speedometer 651.0529062747955
+LGB fold 0 reverse_light_off 699.7720036506653
+LGB fold 0 reverse_light_on 749.6331040859222
+LGB fold 1 correlated_signal 770.3141174316406
+LGB fold 1 fuzzing 777.2074627876282
+LGB fold 1 max_engine_coolant_temp 782.7543439865112
+LGB fold 1 max_speedometer 787.9097108840942
+LGB fold 1 reverse_light_off 794.4019873142242
+LGB fold 1 reverse_light_on 799.7717502117157
+LGB fold 2 correlated_signal 820.3965029716492
+LGB fold 2 fuzzing 825.1410572528839
+LGB fold 2 max_engine_coolant_temp 829.9991800785065
+LGB fold 2 max_speedometer 835.0731053352356
+LGB fold 2 reverse_light_off 840.0680503845215
+LGB fold 2 reverse_light_on 845.3407833576202
+LGB fold 3 correlated_signal 864.9800343513489
+LGB fold 3 fuzzing 871.0656988620758
+LGB fold 3 max_engine_coolant_temp 875.2162852287292
+LGB fold 3 max_speedometer 879.8270745277405
+LGB fold 3 reverse_light_off 885.7198550701141
+LGB fold 3 reverse_light_on 889.6826281547546
+done 889.722603559494

@@ -1,0 +1,20 @@
+{
+ "bus_rate_assumed_bps": 500000.0,
+ "bus_rate_note": "ROAD does not state the bit rate; 500 kbit/s assumed per brief",
+ "T_frame_min_us": 222.0,
+ "T_frame_stuffed_us": 270.0,
+ "peak_frames_per_s_any": 2582,
+ "peak_frames_per_s_ambient": 2412,
+ "mean_frames_per_s_ambient": 2251.219725459942,
+ "approx_bus_load_peak": 0.6455,
+ "n_known_ids": 106,
+ "max_pairs_per_id": 15,
+ "total_selected_pairs": 66,
+ "ae_mac": 9248,
+ "ae_params": 10304,
+ "cycles_per_int_op_assumed": 2.0,
+ "ae_cycles_per_mac_fp32_assumed": 3.0,
+ "ae_cycles_per_mac_int8_assumed": 0.75,
+ "compiled_kernel": "arm-none-eabi-gcc 14.2.1 -O2: ids_update .text 416 B (Cortex-M4F) / 420 B (Cortex-M7); placeholder tables .rodata 39,712 B with MAXP=8, .bss 3,424 B",
+ "timing_caveat": "cycle counts are analytical estimates; nothing was timed on a board"
+}
